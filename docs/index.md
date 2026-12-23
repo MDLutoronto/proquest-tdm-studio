@@ -25,6 +25,6 @@ ProQuest TDM Studio is a web platform for running text analyses on thousands of 
   
 If you wish to have access to both components, you must request them separately.
 
-A more detailed discussion of using AI in ProQuest TDM Studio can be found in this [guide](https://mdlutoronto.github.io/proquest-tdm-studio-token-literacy/).
+A more detailed discussion of using AI in ProQuest TDM Studio can be found in this [guide](https://mdlutoronto.github.io/proquest-tdm-studio-token-literacy/).  
 
  **Technique:** [Text and Data Mining](https://mdlutoronto.github.io/tutorials-search/?technique=Text+and+Data+Mining) \| **Tools:** [ProQuest TDM Studio](https://mdlutoronto.github.io/tutorials-search/?tool=ProQuest+TDM+Studio)
